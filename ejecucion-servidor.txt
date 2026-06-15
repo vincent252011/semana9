@@ -1,0 +1,9 @@
+Al ejecutar el comando `node server.js`
+Node.js inicia el servidor web definido en el archivo y queda escuchando solicitudes en el puerto 3000
+
+En la terminal aparece el mensaje:
+`Servidor ejecutándose en puerto 3000`
+
+Cuando se visita la ruta `/estado` en el navegador (`http://localhost:3000/estado`)
+el servidor responde con un objeto JSON que muestra el estado del servicio indicando que el servidor está funcionando 
+y que corresponde a una API comunitaria
